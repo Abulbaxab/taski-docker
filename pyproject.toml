@@ -1,0 +1,4 @@
+[tool.ruff.lint.isort]
+known-first-party = ["api"]
+[tool.isort]
+known_first_party = ["api"]
